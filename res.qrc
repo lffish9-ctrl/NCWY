@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/">
+        <file>resources/delete.png</file>
+        <file>resources/disable.png</file>
+        <file>resources/edit.png</file>
+        <file>resources/enable.png</file>
+        <file>resources/filter.png</file>
+        <file>resources/force_run.png</file>
+        <file>resources/group.png</file>
+        <file>resources/root.png</file>
+        <file>resources/run.png</file>
+    </qresource>
+</RCC>
